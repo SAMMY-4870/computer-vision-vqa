@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+ENV/
+env/
+.Python
+
+# Jupyter
+.ipynb_checkpoints
+
+# Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+
+# PyTorch / model artifacts
+*.pt
+*.pth
+model/*.pth
+
+# SQLite database
+*.db
+
+# uploads
+static/uploads/
+
+# system
+.DS_Store
+Thumbs.db
