@@ -1,7 +1,6 @@
-# Visual Question Answering Project
+# computer-vision-vqa
 
-This project is a simple Flask app for uploading an image and asking a question about it.
-It uses a deep learning Vision-Language model (`Salesforce/blip-vqa-base`) to generate answers and a ResNet classifier helper for optional image classification logic.
+AI Visual Question Answering (VQA) system using Computer Vision and NLP. Users can upload an image and ask questions about it, and the AI model analyzes the image to generate accurate answers using deep learning models (BLIP).
 
 ## Setup
 
@@ -26,9 +25,9 @@ python app.py
 
 Then open `http://127.0.0.1:5000` in your browser.
 
-## Training a classifier
+## Optional training
 
-If you want to train a custom classification model for your own image classes, create a folder structure like:
+If you want to train a custom classifier for your own image classes, create a folder structure like:
 
 ```
 data\train\class_a\...
@@ -50,3 +49,4 @@ This will save a fine-tuned ResNet50 checkpoint to `model/resnet50_finetuned.pth
 - `app.py` uses the BLIP VQA model for question answering.
 - Image uploads are stored safely in `static/uploads`.
 - Query history is saved to `history.db`.
+
